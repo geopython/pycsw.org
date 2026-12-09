@@ -37,5 +37,5 @@ active_page: publications_index
   * [Presentation](foss4g2013)
 * OSGeo Journal Volume 11
   * [HTML](http://svn.osgeo.org/osgeo/journal/volume_11/en-us/master_pdf/OSGeo_Journal_Volume_11.pdf)
-  * [LaTeX source]({{ /publications/osgeo_journal_2011.tex | relative_url }})
+  * [LaTeX source](/publications/osgeo_journal_2011.tex)
   
